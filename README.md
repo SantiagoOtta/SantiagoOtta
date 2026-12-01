@@ -27,6 +27,10 @@ con tareas de QA y Testing de aplicaciones web.
 
 ## 📌 Proyectos destacados
 
+### 🎮 [El Limbo](https://github.com/SantiagoOtta/el-limbo)
+Juego de rol por turnos en Java y Swing, con interfaz gráfica Swing, guardado de partidas e hilos.
+Proyecto final de Paradigma Orientado a Objetos (UADE). [Descargalo y jugalo](https://github.com/SantiagoOtta/el-limbo/releases/latest).
+
 ### 🅿️ [Sistema de Gestión de Estacionamiento](https://github.com/SantiagoOtta/programacion1-tp-uade)
 Aplicación CLI en Python para gestión de plazas, reservas y vehículos.
 Incluye roles de usuario, persistencia en JSON, cálculo de tarifas y tests con pytest.
